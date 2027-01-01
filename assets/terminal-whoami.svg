@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="Cyberpunk Terminal — whoami Darshil Shah">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060a16"/>
+      <stop offset="100%" stop-color="#0c1226"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172e"/>
+      <stop offset="50%" stop-color="#141e3c"/>
+      <stop offset="100%" stop-color="#1b1436"/>
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.75"/>
+      <stop offset="50%" stop-color="#7b2fff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0.75"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes statusGlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+    .blink { animation: cursorBlink 1s step-end infinite; }
+    .sglow { animation: statusGlow 2.2s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Frame -->
+  <rect x="2" y="2" width="876" height="260" rx="14" fill="url(#termBg)" stroke="url(#frameGrad)" stroke-width="1.6"/>
+
+  <!-- Top window bar -->
+  <path d="M 16 2 L 864 2 Q 878 2 878 16 L 878 38 L 2 38 L 2 16 Q 2 2 16 2 Z" fill="url(#barGrad)"/>
+  <line x1="2" y1="38" x2="878" y2="38" stroke="#223158" stroke-width="1"/>
+
+  <!-- Window controls -->
+  <circle cx="24" cy="20" r="5.5" fill="#ff2a85"/>
+  <circle cx="44" cy="20" r="5.5" fill="#ffb800"/>
+  <circle cx="64" cy="20" r="5.5" fill="#00ff9d"/>
+
+  <text x="440" y="24" class="mono" font-size="11.5" fill="#8fa7d9" text-anchor="middle" letter-spacing="0.5">darshil@cyber-deck: ~/profile  —  zsh</text>
+  <circle class="sglow" cx="810" cy="20" r="3.5" fill="#00ff9d"/>
+  <text x="820" y="24" class="mono" font-size="10.5" fill="#00ff9d" font-weight="600">LIVE</text>
+
+  <!-- Terminal Body -->
+  <g class="mono" font-size="13">
+    <!-- Prompt 1 -->
+    <text x="26" y="68">
+      <tspan fill="#00ff9d" font-weight="700">darshil</tspan><tspan fill="#556b96">@</tspan><tspan fill="#00f5ff" font-weight="700">dev</tspan><tspan fill="#556b96">:</tspan><tspan fill="#b983ff">~</tspan><tspan fill="#ff4ea3">$</tspan><tspan fill="#f0f6ff"> cat identity.json</tspan>
+    </text>
+
+    <!-- JSON lines -->
+    <text x="26" y="96" fill="#7084ad">{</text>
+
+    <text x="46" y="120">
+      <tspan fill="#00f5ff">"name"</tspan><tspan fill="#6c80a8">:</tspan><tspan fill="#ffe08a"> "Darshil Shah"</tspan><tspan fill="#6c80a8">,</tspan>
+    </text>
+    <text x="46" y="144">
+      <tspan fill="#00f5ff">"role"</tspan><tspan fill="#6c80a8">:</tspan><tspan fill="#ffe08a"> "Student &amp; Aspiring Software Engineer"</tspan><tspan fill="#6c80a8">,</tspan>
+    </text>
+    <text x="46" y="168">
+      <tspan fill="#00f5ff">"mission"</tspan><tspan fill="#6c80a8">:</tspan><tspan fill="#00ff9d"> "Solving real-world problems using intelligence"</tspan><tspan fill="#6c80a8">,</tspan>
+    </text>
+    <text x="46" y="192">
+      <tspan fill="#00f5ff">"focus"</tspan><tspan fill="#6c80a8">:</tspan><tspan fill="#e2d1ff"> [</tspan><tspan fill="#ff7eb6">"Full-Stack Web"</tspan><tspan fill="#6c80a8">, </tspan><tspan fill="#ff7eb6">"AI / ML"</tspan><tspan fill="#6c80a8">, </tspan><tspan fill="#ff7eb6">"Secure Backends"</tspan><tspan fill="#6c80a8">, </tspan><tspan fill="#ff7eb6">"Databases"</tspan><tspan fill="#e2d1ff">]</tspan><tspan fill="#6c80a8">,</tspan>
+    </text>
+    <text x="46" y="216">
+      <tspan fill="#00f5ff">"status"</tspan><tspan fill="#6c80a8">:</tspan><tspan fill="#b983ff"> "Always learning, building &amp; turning ideas into real software"</tspan>
+    </text>
+
+    <text x="26" y="240" fill="#7084ad">}</text>
+
+    <!-- Bottom prompt + blinking cursor on right side -->
+    <text x="646" y="240" font-size="12">
+      <tspan fill="#00ff9d">❯</tspan><tspan fill="#6c80a8"> next_build --ship</tspan><tspan class="blink" fill="#00f5ff"> ▋</tspan>
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 304" width="880" height="304" role="img" aria-label="Tech Arsenal Matrix — Darshil Shah">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b18"/>
+      <stop offset="100%" stop-color="#0d1328"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0095ff"/>
+      <stop offset="100%" stop-color="#00f5ff"/>
+    </linearGradient>
+    <linearGradient id="violetBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7b2fff"/>
+      <stop offset="100%" stop-color="#d28aff"/>
+    </linearGradient>
+    <linearGradient id="pinkBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a85"/>
+      <stop offset="100%" stop-color="#ff85b3"/>
+    </linearGradient>
+    <linearGradient id="greenBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00b377"/>
+      <stop offset="100%" stop-color="#00ff9d"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes fillIn {
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
+    }
+    @keyframes pulseLine {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.35; }
+    }
+    .bar-anim {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: fillIn 1.1s ease-out both;
+    }
+    .pline { animation: pulseLine 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer Card -->
+  <rect x="2" y="2" width="876" height="300" rx="14" fill="url(#panelBg)" stroke="#1d2c4f" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <g class="mono" font-size="11.5" letter-spacing="1.4">
+    <text x="26" y="30" fill="#00f5ff" font-weight="700">// TECH_ARSENAL.SYS</text>
+    <text x="854" y="30" fill="#6d83b0" text-anchor="end">4 MODULES LOADED</text>
+  </g>
+  <line x1="26" y1="42" x2="854" y2="42" stroke="#1b2847" stroke-width="1"/>
+  <line class="pline" x1="26" y1="42" x2="188" y2="42" stroke="#00f5ff" stroke-width="1.8"/>
+
+  <!-- Quadrant 1: Languages -->
+  <g transform="translate(26, 60)">
+    <rect x="0" y="0" width="404" height="104" rx="10" fill="#0a1022" stroke="#00f5ff" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11" fill="#00f5ff" font-weight="700" letter-spacing="1">01 // CORE LANGUAGES</text>
+    <g class="mono" font-size="10.8" font-weight="600">
+      <rect x="16" y="38" width="84" height="24" rx="5" fill="#062030" stroke="#00f5ff" stroke-opacity="0.45"/>
+      <text x="58" y="54" fill="#b8fbff" text-anchor="middle">JavaScript</text>
+
+      <rect x="107" y="38" width="84" height="24" rx="5" fill="#062030" stroke="#00f5ff" stroke-opacity="0.45"/>
+      <text x="149" y="54" fill="#b8fbff" text-anchor="middle">TypeScript</text>
+
+      <rect x="198" y="38" width="62" height="24" rx="5" fill="#062030" stroke="#00f5ff" stroke-opacity="0.45"/>
+      <text x="229" y="54" fill="#b8fbff" text-anchor="middle">Python</text>
+
+      <rect x="267" y="38" width="44" height="24" rx="5" fill="#062030" stroke="#00f5ff" stroke-opacity="0.45"/>
+      <text x="289" y="54" fill="#b8fbff" text-anchor="middle">SQL</text>
+
+      <rect x="318" y="38" width="70" height="24" rx="5" fill="#062030" stroke="#00f5ff" stroke-opacity="0.45"/>
+      <text x="353" y="54" fill="#b8fbff" text-anchor="middle">HTML/CSS</text>
+    </g>
+    <rect x="16" y="76" width="372" height="8" rx="4" fill="#131f3b"/>
+    <rect class="bar-anim" x="16" y="76" width="335" height="8" rx="4" fill="url(#cyanBar)"/>
+    <text x="388" y="96" class="mono" font-size="9.5" fill="#5e87a8" text-anchor="end">HTML5 · CSS3 · ES2025</text>
+  </g>
+
+  <!-- Quadrant 2: Frontend -->
+  <g transform="translate(450, 60)">
+    <rect x="0" y="0" width="404" height="104" rx="10" fill="#0a1022" stroke="#b983ff" stroke-opacity="0.38" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11" fill="#c79aff" font-weight="700" letter-spacing="1">02 // FRONTEND &amp; UI</text>
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="16" y="38" width="66" height="24" rx="5" fill="#191030" stroke="#b983ff" stroke-opacity="0.45"/>
+      <text x="49" y="54" fill="#ebd9ff" text-anchor="middle">React</text>
+
+      <rect x="90" y="38" width="76" height="24" rx="5" fill="#191030" stroke="#b983ff" stroke-opacity="0.45"/>
+      <text x="128" y="54" fill="#ebd9ff" text-anchor="middle">Next.js</text>
+
+      <rect x="174" y="38" width="104" height="24" rx="5" fill="#191030" stroke="#b983ff" stroke-opacity="0.45"/>
+      <text x="226" y="54" fill="#ebd9ff" text-anchor="middle">Tailwind CSS</text>
+
+      <rect x="286" y="38" width="102" height="24" rx="5" fill="#191030" stroke="#b983ff" stroke-opacity="0.45"/>
+      <text x="337" y="54" fill="#ebd9ff" text-anchor="middle">Web Design</text>
+    </g>
+    <rect x="16" y="76" width="372" height="8" rx="4" fill="#181938"/>
+    <rect class="bar-anim" x="16" y="76" width="320" height="8" rx="4" fill="url(#violetBar)"/>
+    <text x="388" y="96" class="mono" font-size="9.5" fill="#7c6ba3" text-anchor="end">RESPONSIVE · MODERN INTERFACES</text>
+  </g>
+
+  <!-- Quadrant 3: Backend & Data -->
+  <g transform="translate(26, 178)">
+    <rect x="0" y="0" width="404" height="104" rx="10" fill="#0a1022" stroke="#00ff9d" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11" fill="#00ff9d" font-weight="700" letter-spacing="1">03 // BACKEND &amp; DATABASES</text>
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="16" y="38" width="76" height="24" rx="5" fill="#06221c" stroke="#00ff9d" stroke-opacity="0.45"/>
+      <text x="54" y="54" fill="#c7ffea" text-anchor="middle">Node.js</text>
+
+      <rect x="100" y="38" width="96" height="24" rx="5" fill="#06221c" stroke="#00ff9d" stroke-opacity="0.45"/>
+      <text x="148" y="54" fill="#c7ffea" text-anchor="middle">PostgreSQL</text>
+
+      <rect x="204" y="38" width="68" height="24" rx="5" fill="#06221c" stroke="#00ff9d" stroke-opacity="0.45"/>
+      <text x="238" y="54" fill="#c7ffea" text-anchor="middle">SQLite</text>
+
+      <rect x="280" y="38" width="108" height="24" rx="5" fill="#06221c" stroke="#00ff9d" stroke-opacity="0.45"/>
+      <text x="334" y="54" fill="#c7ffea" text-anchor="middle">REST · Vercel</text>
+    </g>
+    <rect x="16" y="76" width="372" height="8" rx="4" fill="#10212d"/>
+    <rect class="bar-anim" x="16" y="76" width="312" height="8" rx="4" fill="url(#greenBar)"/>
+    <text x="388" y="96" class="mono" font-size="9.5" fill="#51947c" text-anchor="end">AES-256 · SCRYPT · CSRF · CSP</text>
+  </g>
+
+  <!-- Quadrant 4: AI / ML & Problem Solving -->
+  <g transform="translate(450, 178)">
+    <rect x="0" y="0" width="404" height="104" rx="10" fill="#0a1022" stroke="#ff2a85" stroke-opacity="0.38" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11" fill="#ff5fa6" font-weight="700" letter-spacing="1">04 // AI / ML &amp; INTELLIGENCE</text>
+    <g class="mono" font-size="11" font-weight="600">
+      <rect x="16" y="38" width="76" height="24" rx="5" fill="#280d20" stroke="#ff2a85" stroke-opacity="0.45"/>
+      <text x="54" y="54" fill="#ffd2e7" text-anchor="middle">AI / ML</text>
+
+      <rect x="100" y="38" width="110" height="24" rx="5" fill="#280d20" stroke="#ff2a85" stroke-opacity="0.45"/>
+      <text x="155" y="54" fill="#ffd2e7" text-anchor="middle">Automation</text>
+
+      <rect x="218" y="38" width="170" height="24" rx="5" fill="#280d20" stroke="#ff2a85" stroke-opacity="0.45"/>
+      <text x="303" y="54" fill="#ffd2e7" text-anchor="middle">Real-World Solving</text>
+    </g>
+    <rect x="16" y="76" width="372" height="8" rx="4" fill="#23162b"/>
+    <rect class="bar-anim" x="16" y="76" width="346" height="8" rx="4" fill="url(#pinkBar)"/>
+    <text x="388" y="96" class="mono" font-size="9.5" fill="#a86284" text-anchor="end">LOGIC · DATA · APPLIED INTELLIGENCE</text>
+  </g>
+</svg>

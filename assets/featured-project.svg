@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 206" width="880" height="206" role="img" aria-label="Featured Project — dev-finserve">
+  <defs>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d1f"/>
+      <stop offset="60%" stop-color="#0d132a"/>
+      <stop offset="100%" stop-color="#190e2e"/>
+    </linearGradient>
+    <linearGradient id="accentLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00f5ff"/>
+      <stop offset="50%" stop-color="#7b2fff"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes dotLive {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dlive { animation: dotLive 1.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="876" height="202" rx="14" fill="url(#projBg)" stroke="#23345e" stroke-width="1.5"/>
+  <!-- Left neon accent strip -->
+  <rect x="2" y="22" width="5" height="162" rx="2.5" fill="url(#accentLeft)"/>
+
+  <!-- Top meta line -->
+  <g class="mono" font-size="11" letter-spacing="1.2">
+    <text x="28" y="34" fill="#00f5ff" font-weight="700">FLAGSHIP_BUILD // 01</text>
+    <circle class="dlive" cx="766" cy="30" r="3.5" fill="#00ff9d"/>
+    <text x="777" y="34" fill="#00ff9d" font-weight="600">PRODUCTION</text>
+  </g>
+
+  <!-- Title -->
+  <text x="28" y="70" class="sans" font-size="28" font-weight="800" fill="#eef6ff">dev-finserve</text>
+  <rect x="214" y="48" width="112" height="24" rx="12" fill="#0f253d" stroke="#00f5ff" stroke-opacity="0.45"/>
+  <text x="270" y="64" class="mono" font-size="10.5" fill="#7beeff" text-anchor="middle" font-weight="600">NODE.JS · FULL-STACK</text>
+
+  <!-- Description -->
+  <text x="28" y="102" class="sans" font-size="14" fill="#b4c4e4">
+    Secure loan consultancy platform, interactive EMI estimator &amp; encrypted customer intake system
+  </text>
+  <text x="28" y="122" class="sans" font-size="14" fill="#8ea3cc">
+    with a protected admin dashboard, CSV export, and dual SQLite / PostgreSQL support on Vercel.
+  </text>
+
+  <!-- Security / Tech feature badges -->
+  <g class="mono" font-size="10.8" font-weight="600">
+    <rect x="28" y="146" width="122" height="28" rx="6" fill="#07221d" stroke="#00ff9d" stroke-opacity="0.45"/>
+    <text x="89" y="164" fill="#9fffe0" text-anchor="middle">AES-256-GCM</text>
+
+    <rect x="160" y="146" width="112" height="28" rx="6" fill="#1b1236" stroke="#b983ff" stroke-opacity="0.45"/>
+    <text x="216" y="164" fill="#e2d1ff" text-anchor="middle">scrypt Auth</text>
+
+    <rect x="282" y="146" width="120" height="28" rx="6" fill="#081e33" stroke="#00f5ff" stroke-opacity="0.45"/>
+    <text x="342" y="164" fill="#b2f7ff" text-anchor="middle">CSP + CSRF</text>
+
+    <rect x="412" y="146" width="124" height="28" rx="6" fill="#271024" stroke="#ff2a85" stroke-opacity="0.45"/>
+    <text x="474" y="164" fill="#ffcde2" text-anchor="middle">SQLite / Postgres</text>
+
+    <rect x="546" y="146" width="102" height="28" rx="6" fill="#101a33" stroke="#6384c9" stroke-opacity="0.45"/>
+    <text x="597" y="164" fill="#cad8f7" text-anchor="middle">Rate Limited</text>
+
+    <text x="850" y="164" fill="#00f5ff" text-anchor="end" font-size="11.5">VIEW REPO →</text>
+  </g>
+</svg>

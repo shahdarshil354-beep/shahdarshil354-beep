@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120" role="img" aria-label="Cyberpunk neon footer wave">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5ff" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#7b2fff" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff2a85" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a85" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#00f5ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00ff9d" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060a16" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#090f24" stop-opacity="0.95"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="880" height="120" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    @keyframes driftA {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-28px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(28px); }
+    }
+    .wA { animation: driftA 7s ease-in-out infinite; }
+    .wB { animation: driftB 8.5s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="880" height="120" fill="url(#footerBg)"/>
+    <path class="wA" d="M -40 58 Q 110 22, 260 58 T 560 58 T 860 58 T 1160 58 L 1160 130 L -40 130 Z" fill="url(#wave1)"/>
+    <path class="wB" d="M -60 72 Q 90 100, 240 68 T 540 68 T 840 68 T 1140 68 L 1140 130 L -60 130 Z" fill="url(#wave2)"/>
+    <text x="440" y="96" class="mono" font-size="11.5" fill="#d9f4ff" text-anchor="middle" letter-spacing="1.6" font-weight="600">
+      // EOF — KEEP BUILDING • KEEP LEARNING • BREAK LIMITS
+    </text>
+  </g>
+</svg>
