@@ -18,39 +18,46 @@
   <rect x="1.5" y="1.5" width="423" height="215" rx="14" fill="url(#lBg)" stroke="url(#lBorder)" stroke-width="1.5"/>
 
   <text x="20" y="30" class="mono" font-size="11" fill="#ff5fa6" font-weight="700" letter-spacing="1.1">// LANG_RADAR</text>
-  <text x="406" y="30" class="mono" font-size="9.5" fill="#c79aff" text-anchor="end" font-weight="600">TOP: JAVASCRIPT</text>
+  <text x="406" y="30" class="mono" font-size="9.5" fill="#c79aff" text-anchor="end" font-weight="600">TOP: PYTHON</text>
   <line x1="20" y1="42" x2="406" y2="42" stroke="#221e42" stroke-width="1"/>
 
   <g>
-    <circle cx="24" cy="66" r="4" fill="#f7df1e"/>
-    <text x="36" y="70" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">JavaScript</text>
-    <text x="406" y="70" class="mono" font-size="10.5" fill="#f7df1e" text-anchor="end" font-weight="700">41.8%</text>
+    <circle cx="24" cy="66" r="4" fill="#00f5ff"/>
+    <text x="36" y="70" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">Python</text>
+    <text x="406" y="70" class="mono" font-size="10.5" fill="#00f5ff" text-anchor="end" font-weight="700">56.0%</text>
     <rect x="20" y="76" width="386" height="6" rx="3" fill="#131f3a"/>
-    <rect class="lbar" x="20" y="76" width="161.3" height="6" rx="3" fill="#f7df1e"/>
+    <rect class="lbar" x="20" y="76" width="216.2" height="6" rx="3" fill="#00f5ff"/>
   </g>
   <g>
-    <circle cx="24" cy="93" r="4" fill="#b983ff"/>
-    <text x="36" y="97" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">CSS</text>
-    <text x="406" y="97" class="mono" font-size="10.5" fill="#b983ff" text-anchor="end" font-weight="700">23.2%</text>
+    <circle cx="24" cy="93" r="4" fill="#3178c6"/>
+    <text x="36" y="97" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">TypeScript</text>
+    <text x="406" y="97" class="mono" font-size="10.5" fill="#3178c6" text-anchor="end" font-weight="700">26.6%</text>
     <rect x="20" y="103" width="386" height="6" rx="3" fill="#131f3a"/>
-    <rect class="lbar" x="20" y="103" width="89.7" height="6" rx="3" fill="#b983ff"/>
+    <rect class="lbar" x="20" y="103" width="102.5" height="6" rx="3" fill="#3178c6"/>
   </g>
   <g>
-    <circle cx="24" cy="120" r="4" fill="#ff5f56"/>
-    <text x="36" y="124" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">HTML</text>
-    <text x="406" y="124" class="mono" font-size="10.5" fill="#ff5f56" text-anchor="end" font-weight="700">17.9%</text>
+    <circle cx="24" cy="120" r="4" fill="#f7df1e"/>
+    <text x="36" y="124" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">JavaScript</text>
+    <text x="406" y="124" class="mono" font-size="10.5" fill="#f7df1e" text-anchor="end" font-weight="700">9.3%</text>
     <rect x="20" y="130" width="386" height="6" rx="3" fill="#131f3a"/>
-    <rect class="lbar" x="20" y="130" width="69.2" height="6" rx="3" fill="#ff5f56"/>
+    <rect class="lbar" x="20" y="130" width="36.0" height="6" rx="3" fill="#f7df1e"/>
   </g>
   <g>
-    <circle cx="24" cy="147" r="4" fill="#00f5ff"/>
-    <text x="36" y="151" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">Python</text>
-    <text x="406" y="151" class="mono" font-size="10.5" fill="#00f5ff" text-anchor="end" font-weight="700">17.0%</text>
+    <circle cx="24" cy="147" r="4" fill="#b983ff"/>
+    <text x="36" y="151" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">CSS</text>
+    <text x="406" y="151" class="mono" font-size="10.5" fill="#b983ff" text-anchor="end" font-weight="700">4.0%</text>
     <rect x="20" y="157" width="386" height="6" rx="3" fill="#131f3a"/>
-    <rect class="lbar" x="20" y="157" width="65.8" height="6" rx="3" fill="#00f5ff"/>
+    <rect class="lbar" x="20" y="157" width="15.3" height="6" rx="3" fill="#b983ff"/>
+  </g>
+  <g>
+    <circle cx="24" cy="174" r="4" fill="#ff5f56"/>
+    <text x="36" y="178" class="mono" font-size="10.8" fill="#e6f0ff" font-weight="600">HTML</text>
+    <text x="406" y="178" class="mono" font-size="10.5" fill="#ff5f56" text-anchor="end" font-weight="700">3.1%</text>
+    <rect x="20" y="184" width="386" height="6" rx="3" fill="#131f3a"/>
+    <rect class="lbar" x="20" y="184" width="11.8" height="6" rx="3" fill="#ff5f56"/>
   </g>
 
   <line x1="20" y1="196" x2="406" y2="196" stroke="#1e1b38" stroke-width="1"/>
   <text x="20" y="209" class="mono" font-size="8.6" fill="#6f6699">NON-FORK PUBLIC REPOS</text>
-  <text x="406" y="209" class="mono" font-size="8.6" fill="#7c93bd" text-anchor="end">2027-01-01 11:24 UTC</text>
+  <text x="406" y="209" class="mono" font-size="8.6" fill="#7c93bd" text-anchor="end">2027-01-01 11:39 UTC</text>
 </svg>
