@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 212" width="880" height="212" role="img" aria-label="Featured Project — XeroxFlow">
+  <defs>
+    <linearGradient id="xfBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d1f"/>
+      <stop offset="56%" stop-color="#0f112a"/>
+      <stop offset="100%" stop-color="#0c222e"/>
+    </linearGradient>
+    <linearGradient id="xfAccent" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00ff9d"/>
+      <stop offset="50%" stop-color="#00f5ff"/>
+      <stop offset="100%" stop-color="#b983ff"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes dotPulseXf {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .dlive-xf { animation: dotPulseXf 1.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="876" height="208" rx="14" fill="url(#xfBg)" stroke="#23415e" stroke-width="1.5"/>
+  <!-- Left neon accent strip -->
+  <rect x="2" y="22" width="5" height="168" rx="2.5" fill="url(#xfAccent)"/>
+
+  <!-- Top meta line -->
+  <g class="mono" font-size="11" letter-spacing="1.2">
+    <text x="28" y="34" fill="#00ff9d" font-weight="700">FLAGSHIP_BUILD // 01</text>
+    <circle class="dlive-xf" cx="762" cy="30" r="3.5" fill="#00f5ff"/>
+    <text x="773" y="34" fill="#00f5ff" font-weight="600">FLAGSHIP</text>
+  </g>
+
+  <!-- Title & Primary Stack Pill -->
+  <text x="28" y="70" class="sans" font-size="28" font-weight="800" fill="#eef6ff">XeroxFlow</text>
+  <rect x="180" y="48" width="218" height="24" rx="12" fill="#0c2638" stroke="#00ff9d" stroke-opacity="0.48"/>
+  <text x="289" y="64" class="mono" font-size="10.4" fill="#9fffe0" text-anchor="middle" font-weight="600">PYTHON · TS · ELECTRON</text>
+
+  <!-- Description -->
+  <text x="28" y="102" class="sans" font-size="14" fill="#b8cae6">
+    Smart WhatsApp-to-Print automation for photocopy shops — EN + Hinglish command parser,
+  </text>
+  <text x="28" y="122" class="sans" font-size="14" fill="#8ea5cc">
+    Meta Cloud API relay, live WebSocket print queue, INR pricing engine &amp; 10 safety rules.
+  </text>
+
+  <!-- Feature Badges -->
+  <g class="mono" font-size="10.6" font-weight="600">
+    <rect x="28" y="150" width="96" height="28" rx="6" fill="#072226" stroke="#00f5ff" stroke-opacity="0.45"/>
+    <text x="76" y="168" fill="#b2f7ff" text-anchor="middle">FastAPI</text>
+
+    <rect x="134" y="150" width="128" height="28" rx="6" fill="#1a1238" stroke="#b983ff" stroke-opacity="0.45"/>
+    <text x="198" y="168" fill="#e2d1ff" text-anchor="middle">React + Tailwind</text>
+
+    <rect x="272" y="150" width="128" height="28" rx="6" fill="#07231d" stroke="#00ff9d" stroke-opacity="0.45"/>
+    <text x="336" y="168" fill="#9fffe0" text-anchor="middle">WhatsApp API</text>
+
+    <rect x="410" y="150" width="112" height="28" rx="6" fill="#281126" stroke="#ff2a85" stroke-opacity="0.45"/>
+    <text x="466" y="168" fill="#ffcde2" text-anchor="middle">PyMuPDF</text>
+
+    <rect x="532" y="150" width="144" height="28" rx="6" fill="#101b36" stroke="#6384c9" stroke-opacity="0.45"/>
+    <text x="604" y="168" fill="#cad8f7" text-anchor="middle">10 Safety Rules</text>
+
+    <text x="850" y="168" fill="#00ff9d" text-anchor="end" font-size="11.5">VIEW REPO →</text>
+  </g>
+</svg>

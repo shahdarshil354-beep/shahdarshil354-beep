@@ -29,7 +29,7 @@
 
   <!-- Top meta line -->
   <g class="mono" font-size="11" letter-spacing="1.2">
-    <text x="28" y="34" fill="#00f5ff" font-weight="700">FLAGSHIP_BUILD // 01</text>
+    <text x="28" y="34" fill="#00f5ff" font-weight="700">FLAGSHIP_BUILD // 02</text>
     <circle class="dlive" cx="766" cy="30" r="3.5" fill="#00ff9d"/>
     <text x="777" y="34" fill="#00ff9d" font-weight="600">PRODUCTION</text>
   </g>

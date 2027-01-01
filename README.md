@@ -47,7 +47,13 @@
 
 <img src="./assets/divider-neon.svg" alt="" width="100%" />
 
-<!-- FEATURED BUILD -->
+<!-- FEATURED BUILDS -->
+<a href="https://github.com/shahdarshil354-beep/XeroxFlow">
+  <img src="./assets/featured-xeroxflow.svg" alt="Featured Build — XeroxFlow" width="100%" />
+</a>
+
+<br />
+
 <a href="https://github.com/shahdarshil354-beep/dev-finserve">
   <img src="./assets/featured-project.svg" alt="Featured Build — dev-finserve" width="100%" />
 </a>
