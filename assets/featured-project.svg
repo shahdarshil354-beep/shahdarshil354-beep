@@ -36,8 +36,8 @@
 
   <!-- Title -->
   <text x="28" y="70" class="sans" font-size="28" font-weight="800" fill="#eef6ff">dev-finserve</text>
-  <rect x="214" y="48" width="112" height="24" rx="12" fill="#0f253d" stroke="#00f5ff" stroke-opacity="0.45"/>
-  <text x="270" y="64" class="mono" font-size="10.5" fill="#7beeff" text-anchor="middle" font-weight="600">NODE.JS · FULL-STACK</text>
+  <rect x="216" y="48" width="156" height="24" rx="12" fill="#0f253d" stroke="#00f5ff" stroke-opacity="0.45"/>
+  <text x="294" y="64" class="mono" font-size="10.5" fill="#7beeff" text-anchor="middle" font-weight="600">NODE.JS · FULL-STACK</text>
 
   <!-- Description -->
   <text x="28" y="102" class="sans" font-size="14" fill="#b4c4e4">

@@ -74,7 +74,7 @@
     </g>
     <rect x="16" y="76" width="372" height="8" rx="4" fill="#131f3b"/>
     <rect class="bar-anim" x="16" y="76" width="335" height="8" rx="4" fill="url(#cyanBar)"/>
-    <text x="388" y="96" class="mono" font-size="9.5" fill="#5e87a8" text-anchor="end">HTML5 · CSS3 · ES2025</text>
+    <text x="388" y="96" class="mono" font-size="9.5" fill="#5e87a8" text-anchor="end">HTML5 · CSS3 · ES2026</text>
   </g>
 
   <!-- Quadrant 2: Frontend -->
